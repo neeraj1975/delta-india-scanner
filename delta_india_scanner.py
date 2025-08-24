@@ -141,8 +141,7 @@ with st.sidebar:
 st.caption(f"Base URL: {BASE_URL} — using public endpoints, no API key required.")
 
 # Auto-refresh
-st_autorefresh = st.experimental_rerun  # compatibility shim in case of Streamlit versions
-st_autorefresh_count = st.experimental_get_query_params()
+
 
 # Use Streamlit's built-in autorefresh utility if available
 try:
